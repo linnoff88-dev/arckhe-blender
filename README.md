@@ -34,7 +34,7 @@ blender -b cena.blend -E CYCLES -a -- --cycles-device OPTIX   # força GPU NVIDI
 
 ## VPS — passo a passo
 
-1. `git clone https://github.com/inematds/blender && cd blender`
+1. `git clone https://github.com/linnoff88-dev/arckhe-blender && cd blender`
 2. `sudo apt-get install -y git curl xz-utils` (se faltar)
 3. `sudo scripts/instalar-linux-x64.sh` (com sudo instala também as libs X/GL que a VPS mínima não tem) ou sem sudo, se as libs já existirem.
 4. `export PATH="$HOME/.local/bin:$PATH" && scripts/testar.sh`

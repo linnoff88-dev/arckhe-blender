@@ -1,6 +1,6 @@
 # CLAUDE.md — blender
 
-Procedimentos para instalar e usar o Blender headless (servidor ARM64, VPS x86_64, Windows). Repo: `inematds/blender`, autor dos commits `inematds <inematds@gmail.com>`.
+Procedimentos para instalar e usar o Blender headless (servidor ARM64, VPS x86_64, Windows). Repo: `linnoff88-dev/blender`, autor dos commits `linnoff88-dev <linnoff88-dev@gmail.com>`.
 
 - Todo procedimento novo vira script em `scripts/` + linha no README; o resultado de cada máquina vai em `docs/registro-<maquina>.md`.
 - Teste padrão: `scripts/testar.sh` (gera PNG em `saida/`, que não vai pro git).
