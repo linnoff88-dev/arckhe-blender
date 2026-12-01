@@ -1,3 +1,5 @@
+[![arckhe-blender — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-blender/)
+
 # blender — instalar e usar o Blender (servidor, VPS, Windows)
 
 Procedimentos testados para instalar o Blender e renderizar **sem tela** (headless), para depois usar com agente (Claude/Codex) por script Python (`bpy`).
@@ -16,7 +18,7 @@ Em 14/10/2026 **não existe build oficial Linux ARM64** no blender.org (só `lin
 
 ```bash
 scripts/testar.sh               # usa o 'blender' do PATH
-scripts/testar.sh ~/apps/blender/blender --cpu   # força CPU
+scripts/testar.sh ~/apps/arckhe-blender/blender --cpu   # força CPU
 ```
 Gera `saida/teste-<data>.png` (cubo amarelo) e imprime os dispositivos que o Cycles enxerga e qual foi usado.
 

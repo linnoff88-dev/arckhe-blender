@@ -26,6 +26,6 @@ echo "Baixando $ARQ ..."
 curl -fL -A "$UA" -o "$ARQ" "$BASE/$SERIE/$ARQ"
 tar -xf "$ARQ" && rm "$ARQ"
 ln -sfn "$HOME/apps/blender-$VER-linux-x64" "$HOME/apps/blender"
-mkdir -p ~/.local/bin && ln -sfn "$HOME/apps/blender/blender" ~/.local/bin/blender
+mkdir -p ~/.local/bin && ln -sfn "$HOME/apps/arckhe-blender/blender" ~/.local/bin/blender
 echo "Instalado: $(~/.local/bin/blender --version | head -1)"
 echo "Comando: ~/.local/bin/blender  (garanta ~/.local/bin no PATH)"
